@@ -1,16 +1,90 @@
-# React + Vite
+🚀 SkillWorth
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SkillWorth is a modern web platform designed to help individuals understand, evaluate, and showcase the real value of their skills in today’s competitive landscape.
 
-Currently, two official plugins are available:
+🌐 Live Demo: https://skill-worth-woad.vercel.app/  
+📂 Repository: https://github.com/virajkvk18/SkillWorth
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📌 Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+In a world where skills matter more than degrees, SkillWorth aims to bridge the gap between **learning and real-world value**.
 
-## Expanding the ESLint configuration
+This platform provides users with insights into:
+- The relevance of their skills
+- Potential growth areas
+- A structured way to showcase capabilities
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ✨ Features
+
+- 🎯 **Skill Evaluation**
+  - Analyze and assess user skill sets
+  - Provide structured insights into strengths and gaps
+
+- 📊 **User-Friendly Interface**
+  - Clean and intuitive UI for seamless navigation
+  - Responsive design for all devices
+
+- ⚡ **Fast & Scalable**
+  - Optimized frontend performance
+  - Deployed using modern hosting infrastructure
+
+- 🌐 **Live Deployment**
+  - Easily accessible via Vercel
+
+---
+
+## 🛠️ Tech Stack
+
+**Frontend**
+- React.js
+- Tailwind CSS (if used, otherwise remove)
+- JavaScript / TypeScript
+
+**Deployment**
+- Vercel
+
+**Version Control**
+- Git & GitHub
+
+---
+
+## 🧠 Project Motivation
+
+The idea behind SkillWorth is simple:
+
+> "People often learn skills, but don’t know their real-world worth."
+
+This project was built to:
+- Encourage **skill-based growth**
+- Provide **clarity in career direction**
+- Help users make **data-driven decisions**
+
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/virajkvk18/SkillWorth.git
+cd SkillWorth
+2️⃣ Install dependencies
+npm install
+3️⃣ Run the development server
+npm start
+4️⃣ Build for production
+npm run build
+📂 Project Structure
+SkillWorth/
+│── public/          # Static assets
+│── src/             # Main application code
+│   ├── components/  # Reusable UI components
+│   ├── pages/       # Page-level components
+│   ├── utils/       # Helper functions
+│   └── App.js       # Root component
+│── package.json
+│── README.md
